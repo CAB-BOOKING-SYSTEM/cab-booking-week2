@@ -1,24 +1,33 @@
 import logo from './logo.svg';
 import './App.css';
+import Greeting from './Greeting';
+import Counter from './Counter';
+import ThemeToggle from './ThemeToggle';
+import { ThemeProvider } from './ThemeContext';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <ThemeProvider>
+      <div className="App">
+        
+
+        {/* Demo Components Section */}
+        <div className="demo-section">
+          <h1 style={{ color: '#61dafb', marginTop: '50px' }}>
+            📚 React Components Demo
+          </h1>
+          
+          {/* Component 1: Greeting */}
+          <Greeting name="Alice" message="Welcome to React World!" />
+          
+          {/* Component 2: Counter */}
+          <Counter />
+          
+          {/* Component 3: Theme Toggle */}
+          <ThemeToggle />
+        </div>
+      </div>
+    </ThemeProvider>
   );
 }
 
