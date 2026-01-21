@@ -1,4 +1,4 @@
-# CAB Booking System - Week 1
+# CAB Booking System - Week 2
 ## React & Python Concurrency Demo
 
 ### 👥 Team Members
@@ -15,7 +15,7 @@
 
 ### 🚀 Quick Start
 ```bash
-git clone https://github.com/[username]/cab-booking-iuh-week1.git
+git clone https://github.com/[username]/cab-booking-iuh-week2.git
 cd cab-booking-iuh-week1/week1/react-demo
 npm install
 npm start
