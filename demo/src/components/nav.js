@@ -7,7 +7,7 @@ import Navbar from 'react-bootstrap/Navbar';
 import Nav from 'react-bootstrap/Nav';
 import Offcanvas from 'react-bootstrap/Offcanvas';
 import Button from 'react-bootstrap/Button';
-import { FaBars } from 'react-icons/fa'; 
+import { FaBars } from "react-icons/fa6";
 
 const Navigation = () => {
   const [showOffcanvas, setShowOffcanvas] = useState(false);
@@ -19,7 +19,7 @@ const Navigation = () => {
     <Navbar bg="light" variant="light" expand="lg" sticky="top"> 
       <Container>
         <Navbar.Brand as={Link} to="/" className="fs-3 fw-bold"> 
-          Your Logo 
+          Nhóm 22
         </Navbar.Brand>
 
         <Nav className="ms-auto d-none d-lg-flex"> 
